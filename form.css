@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F5EFE6; 
+}
+
+#logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid #cfd8dc;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  object-fit: cover; 
+  margin-bottom: 20px;
+}
+
+#logo:hover {
+  transform: scale(1.05);
+}
+
+#logo:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+#xlogo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid #cfd8dc;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  object-fit: cover; 
+  margin-bottom: 20px;
+}
+
+#title {
+    font-family: 'Times New Roman, serif';
+    color: white;
+    font-size: 35px;
+    margin-left: 10px;
+    align-self: center;
+}
+
+.form-wrapper {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.form-wrapper h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.form-wrapper p.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-style: italic;
+  color: #cfd8dc;
+}
+
+.form-wrapper input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.form-wrapper button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-wrapper button:hover {
+  background-color: #388e3c;
+}
+
+.form-wrapper small {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #bdbdbd;
+}
+
+.switch-text {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 16px;
+  color: #cfd8dc;
+}
+
+.switch-text a {
+  color: #81c784;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.switch-text a:hover {
+  color: #66bb6a;
+  text-decoration: underline;
+}

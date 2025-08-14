@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Tree QR Generator</title>
+  <!-- Correct path to your QR code JS -->
+  <script src="assets/js/qrcode.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    #qrcode { margin-top: 20px; }
+    button { padding: 8px 14px; }
+  </style>
+</head>
+<body>
+  <h1>Tree QR Generator</h1>
+
+  <label for="treeId">Tree ID:</label>
+  <input type="number" id="treeId" min="1" required>
+  <button onclick="generateQR()">Generate QR</button>
+
+  <div id="qrcode"></div>
+
+  <script>
+    function generateQR() {
+      const treeId = document.getElementById("treeId").value.trim();
+      if (!treeId) {
+        alert("Please enter a Tree ID");
+        return;
+      }
+
+      // Clear old QR
+      document.getElementById("qrcode").innerHTML = "";
+
+      // Custom data for your app scanner
+      const qrData = `treescan://scan?id=${treeId}`;
+
+      // Generate QR
+      new QRCode(document.getElementById("qrcode"), {
+        text: qrData,
+        width: 256,
+        height: 256
+      });
+    }
+  </script>
+</body>
+</html>
